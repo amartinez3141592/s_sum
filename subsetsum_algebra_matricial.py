@@ -100,8 +100,6 @@ def main(Z, suma_objetivo):
             print(palabra, valor_suma)
             if valor_suma == suma_objetivo:
                 return palabra
-    else:
-        seleccion = list(list(f_sol(*list(bits)))[0])
 
     return []
 
